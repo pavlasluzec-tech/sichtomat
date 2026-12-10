@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36177498/README.md)
+[README.md](https://github.com/user-attachments/files/36180370/README.md)
 # ⚙ ŠICHTOMAT
 
 **Směnový kalendář pro Android** – pro nepřetržitý provoz, 4směnný i 5směnný rozpis, s budíkem, widgety a poznámkami.
@@ -40,7 +40,7 @@ Před výměnou telefonu si udělej **Menu → 💾 Záloha a obnova → Exporto
 - 💼 **Brigády a druhá práce**, včetně opakování a hlídání kolize se směnou
 - 📝 **Poznámky s připomínkou**: jako oznámení nebo jako budík, i **opakované** (týdně, měsíčně, ročně)
 - 🌙 **Večer předem**: oznámení, co tě čeká zítra
-- 📅 **Čistý kalendář bez směn** pro ty, kdo na směny nechodí
+- 📅 **Čistý kalendář bez směn** pro ty, kdo na směny nechodí – přepíná se kulatým tlačítkem vlevo nahoře
 - ⏰ **Budík podle směny**, víc zvuků, vlastní MP3, postupné zesilování
 - 🏖 **Dovolená a přesčasy**: zbývající dny a součet hodin za rok
 - 💰 **Orientační mzda**: noční, víkendy, svátky, přesčasy
