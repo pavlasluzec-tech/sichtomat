@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36174587/README.md)
+[README.md](https://github.com/user-attachments/files/36175837/README.md)
 # ⚙ ŠICHTOMAT
 
 **Směnový kalendář pro Android** – pro nepřetržitý provoz, 4směnný i 5směnný rozpis, s budíkem, widgety a poznámkami.
@@ -14,7 +14,7 @@ Na stránce verze sjeď dolů k **Assets** a klepni na soubor `Sichtomat-….apk
 1. Otevři stažený soubor `Sichtomat-….apk`.
 2. Povol **„Instalovat neznámé aplikace“** pro prohlížeč (telefon se zeptá sám).
 3. Když se objeví varování o neznámé aplikaci, klepni na **Instalovat přesto**. Takové varování telefon ukáže u každé aplikace mimo Google Play.
-4. Po prvním spuštění tě provede **průvodce**: vybereš rozpis (kód Synthos, 4/5směnný nebo QR od kolegy), svou skupinu a povolíš budík:
+4. Po prvním spuštění tě provede **průvodce**: zvolíš, jestli chceš jen **čistý kalendář**, nebo směny (kód Synthos, 4/5směnný nebo QR od kolegy) a svou skupinu, a povolíš upozornění:
    - oznámení
    - přesné budíky
    - baterie bez omezení
@@ -38,7 +38,9 @@ Před výměnou telefonu si udělej **Menu → 💾 Záloha a obnova → Exporto
 - ✎ **Změny směn**: dovolená, nemoc, lékař, výměna směny
 - ⚡ **Rychlé akce**: podrž prst na dni a jedním klepnutím zapíšeš dovolenou, nemoc, lékaře nebo volno
 - 💼 **Brigády a druhá práce**, včetně opakování a hlídání kolize se směnou
-- 📝 **Poznámky s připomínkou**: jako oznámení nebo jako budík
+- 📝 **Poznámky s připomínkou**: jako oznámení nebo jako budík, i **opakované** (týdně, měsíčně, ročně)
+- 🌙 **Večer předem**: oznámení, co tě čeká zítra
+- 📅 **Čistý kalendář bez směn** pro ty, kdo na směny nechodí
 - ⏰ **Budík podle směny**, víc zvuků, vlastní MP3, postupné zesilování
 - 🏖 **Dovolená a přesčasy**: zbývající dny a součet hodin za rok
 - 💰 **Orientační mzda**: noční, víkendy, svátky, přesčasy
