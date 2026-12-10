@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36175837/README.md)
+[README.md](https://github.com/user-attachments/files/36177498/README.md)
 # ⚙ ŠICHTOMAT
 
 **Směnový kalendář pro Android** – pro nepřetržitý provoz, 4směnný i 5směnný rozpis, s budíkem, widgety a poznámkami.
@@ -49,7 +49,7 @@ Před výměnou telefonu si udělej **Menu → 💾 Záloha a obnova → Exporto
 - 📋 **Rozpisy Synthos podle kódu** (19 rozpisů)
 - ✎ **Vlastní cyklus směn** pro jiné firmy (editor vzoru, časy směn, přenos QR kódem)
 - 📊 **Grafy a roční statistika**
-- 🎨 **9 vzhledů + vlastní barvy** včetně „Vysokého kontrastu“ a 🔍 **lupy** (zvětšení písma)
+- 🎨 **9 vzhledů + vlastní barvy** (i barva značek poznámek a brigád) včetně „Vysokého kontrastu“ a 🔍 **lupy** (zvětšení písma)
 - 🇨🇿 Česky, se svátky a jmeninami
 
 ## 📌 Požadavky
